@@ -1,0 +1,8 @@
+detection:
+  model: yolov8n.pt
+  confidence: 0.4
+counter:
+  line_y: 400
+  direction: down
+congestion:
+  threshold: 50
